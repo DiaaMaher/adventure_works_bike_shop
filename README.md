@@ -1,13 +1,13 @@
-# AdventureWorks Bike Shop — End-to-End Power BI Business Intelligence Dashboard
+# :bar_chart: AdventureWorks Bike Shop — End-to-End Power BI Business Intelligence Dashboard
 
-## Project Overview
+## :bulb: Project Overview
 This repository contains an end-to-end Business Intelligence and Data Analytics solution built in **Microsoft Power BI Desktop** for **AdventureWorks Bike Shop**, a global manufacturer and retailer of cycling equipment, accessories, and apparel[cite: 1, 13]. 
 
 The objective of this project is to transform raw CSV transactional and lookup datasets into an automated, interactive reporting suite that enables leadership to track core KPIs (revenue, profit, order volume, and return rates), evaluate regional performance, simulate pricing scenarios, and identify high-value customer segments[cite: 13, 195].
 
 ---
 
-## Project Workflow & Visual Walkthrough
+## :white_check_mark: Project Workflow & Visual Walkthrough
 
 ### Step 1: Data Ingestion & Exploration (Data View)
 Raw data was imported from multiple CSV sources into Power Query, cleaned, standardized (locale formatting, text extraction, conditional columns), and loaded into the Power BI data model[cite: 13, 31, 32].
@@ -70,7 +70,7 @@ Provides deep visibility into the **`17.4K` unique customers** and **`$1.4K` ave
 
 ---
 
-## Key Technical Skills & Features Demonstrated
+## :hammer_and_wrench: Key Technical Skills & Features Demonstrated
 * **ETL & Data Shaping (Power Query / M):** Locale-aware type conversion, text delimiter extraction, conditional columns, and query profiling[cite: 31, 34, 45, 53, 59].
 * **Data Modeling:** Star & Snowflake schema architecture, active/inactive date relationships, single-directional filter propagation, and report-view field hygiene[cite: 83, 86, 92, 98].
 * **DAX Analytics:** Iterator functions (`SUMX`), context modification (`CALCULATE`, `ALL`), safe division (`DIVIDE`), and Time Intelligence (`DATEADD`, `DATESYTD`, rolling periods)[cite: 123, 154].
@@ -78,7 +78,7 @@ Provides deep visibility into the **`17.4K` unique customers** and **`$1.4K` ave
 
 ---
 
-## How to Use This Repository
+## :warning: How to Use This Repository
 1. Clone the repository and open `general_project_1.pbix` in **Microsoft Power BI Desktop** (Windows)[cite: 1, 14].
 2. Navigate between report tabs using the bottom page bar or the custom left-hand navigation icon rail[cite: 1].
 3. Right-click any product in the **Exec Dashboard** table and select **Drill through $\rightarrow$ Product Detail** to inspect product-specific targets and test the **Price Adjustment (%)** simulator[cite: 1, 3, 188].
