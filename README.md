@@ -79,6 +79,6 @@ Provides deep visibility into the **`17.4K` unique customers** and **`$1.4K` ave
 ---
 
 ## :warning: How to Use This Repository
-1. Clone the repository and open `general_project_1.pbix` in **Microsoft Power BI Desktop** (Windows)[cite: 1, 14].
+1. Clone the repository and open `Adventure_Works.pbix` in **Microsoft Power BI Desktop** (Windows)[cite: 1, 14].
 2. Navigate between report tabs using the bottom page bar or the custom left-hand navigation icon rail[cite: 1].
 3. Right-click any product in the **Exec Dashboard** table and select **Drill through $\rightarrow$ Product Detail** to inspect product-specific targets and test the **Price Adjustment (%)** simulator[cite: 1, 3, 188].
